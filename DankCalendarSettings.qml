@@ -7,6 +7,7 @@ import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
 import qs.Services
+import qs.DCommon.Widgets
 import "./store"
 
 PluginSettings {
@@ -487,7 +488,7 @@ PluginSettings {
                     radius: 8
                     color: Theme.withAlpha(Theme.primary, 0.15)
 
-                    DankIcon {
+                    DIcon {
                         anchors.centerIn: parent
                         name: "bolt"
                         size: 20
@@ -528,7 +529,7 @@ PluginSettings {
                         id: csCollapseBtnRow
                         anchors.centerIn: parent
                         spacing: 4
-                        DankIcon {
+                        DIcon {
                             name: root.cheatSheetExpanded ? "expand_less" : "expand_more"
                             size: 16
                             color: Theme.primary
@@ -592,7 +593,7 @@ PluginSettings {
                                         radius: 6
                                         color: Theme.withAlpha(Theme.primary, 0.12)
 
-                                        DankIcon {
+                                        DIcon {
                                             anchors.centerIn: parent
                                             name: modelData.icon || "info"
                                             size: 16
@@ -690,7 +691,7 @@ PluginSettings {
                                 radius: 6
                                 color: Theme.withAlpha(Theme.primary, 0.12)
 
-                                DankIcon {
+                                DIcon {
                                     anchors.centerIn: parent
                                     name: "terminal"
                                     size: 16
@@ -810,7 +811,7 @@ PluginSettings {
                                     anchors.centerIn: parent
                                     spacing: 4
 
-                                    DankIcon {
+                                    DIcon {
                                         name: parent.parent.copied ? "check" : "content_copy"
                                         size: 13
                                         color: "#ffffff"
@@ -1054,7 +1055,7 @@ PluginSettings {
                     sourceSize.height: 20
                     visible: status === Image.Ready
                 }
-                DankIcon {
+                DIcon {
                     anchors.centerIn: parent
                     name: "notifications_active"
                     size: 18
@@ -1088,7 +1089,7 @@ PluginSettings {
                 RowLayout {
                     anchors.centerIn: parent
                     spacing: 4
-                    DankIcon { name: "send"; size: 14; color: "#ffffff" }
+                    DIcon { name: "send"; size: 14; color: "#ffffff" }
                     StyledText {
                         id: testBtnText
                         text: "发送测试通知"
@@ -1165,7 +1166,7 @@ PluginSettings {
                             anchors.centerIn: parent
                             spacing: 4
 
-                            DankIcon {
+                            DIcon {
                                 name: modelData.icon || "label"
                                 size: 14
                                 color: tagColor
@@ -1185,7 +1186,7 @@ PluginSettings {
                                 radius: 8
                                 color: delTagMouse.containsMouse ? Theme.withAlpha(Theme.error, 0.2) : "transparent"
 
-                                DankIcon {
+                                DIcon {
                                     anchors.centerIn: parent
                                     name: "close"
                                     size: 11
@@ -1210,7 +1211,7 @@ PluginSettings {
                 width: parent.width
                 spacing: Theme.spacingS
 
-                DankTextField {
+                DTextField {
                     Layout.fillWidth: true
                     text: root.newTagNameInput
                     placeholderText: "添加新分类标签 (如: 运动 / 读书 / 会议)..."
@@ -1269,7 +1270,7 @@ PluginSettings {
                 width: parent.width
                 spacing: Theme.spacingS
 
-                DankIcon {
+                DIcon {
                     name: "hub"
                     size: 22
                     color: Theme.primary
@@ -1306,7 +1307,7 @@ PluginSettings {
                         id: collapseBtnRow
                         anchors.centerIn: parent
                         spacing: 4
-                        DankIcon {
+                        DIcon {
                             name: root.aiSectionExpanded ? "expand_less" : "expand_more"
                             size: 16
                             color: Theme.primary
@@ -1337,7 +1338,7 @@ PluginSettings {
                         id: addCustomBtnRow
                         anchors.centerIn: parent
                         spacing: 4
-                        DankIcon { name: "add"; size: 16; color: "#ffffff" }
+                        DIcon { name: "add"; size: 16; color: "#ffffff" }
                         StyledText {
                             text: "添加服务商"
                             font.pixelSize: Theme.fontSizeSmall
@@ -1400,7 +1401,7 @@ PluginSettings {
                                 anchors.centerIn: parent
                                 spacing: 4
 
-                                DankIcon {
+                                DIcon {
                                     name: modelData.icon || "smart_toy"
                                     size: 14
                                     color: modelData.color || Theme.primary
@@ -1457,14 +1458,14 @@ PluginSettings {
                             color: Theme.primary
                         }
                         Item { Layout.fillWidth: true }
-                        DankActionButton {
+                        DActionButton {
                             iconName: "close"
                             onClicked: root.showEditForm = false
                         }
                     }
 
                     StyledText { text: "服务商 ID (英文小写标识):"; font.pixelSize: 11; color: Theme.surfaceVariantText }
-                    DankTextField {
+                    DTextField {
                         width: parent.width
                         text: root.editProviderId
                         placeholderText: "例如: sensenova / deepseek / siliconflow"
@@ -1473,7 +1474,7 @@ PluginSettings {
                     }
 
                     StyledText { text: "显示名称:"; font.pixelSize: 11; color: Theme.surfaceVariantText }
-                    DankTextField {
+                    DTextField {
                         width: parent.width
                         text: root.editProviderName
                         placeholderText: "例如: 商汤日日新 / DeepSeek 官方"
@@ -1481,7 +1482,7 @@ PluginSettings {
                     }
 
                     StyledText { text: "API Base URL 地址:"; font.pixelSize: 11; color: Theme.surfaceVariantText }
-                    DankTextField {
+                    DTextField {
                         width: parent.width
                         text: root.editProviderBaseUrl
                         placeholderText: "https://api.openai.com/v1"
@@ -1489,7 +1490,7 @@ PluginSettings {
                     }
 
                     StyledText { text: "API Key (密匙):"; font.pixelSize: 11; color: Theme.surfaceVariantText }
-                    DankTextField {
+                    DTextField {
                         width: parent.width
                         text: root.editProviderApiKey
                         placeholderText: "sk-..."
@@ -1575,7 +1576,7 @@ PluginSettings {
                                         anchors.centerIn: parent
                                         spacing: 5
 
-                                        DankIcon {
+                                        DIcon {
                                             name: selected ? "check_circle" : "radio_button_unchecked"
                                             size: 14
                                             color: selected ? Theme.primary : Theme.surfaceVariantText
@@ -1597,7 +1598,7 @@ PluginSettings {
                                             border.width: 1
                                             border.color: isVision ? Theme.primary : Theme.outlineVariant
 
-                                            DankIcon {
+                                            DIcon {
                                                 anchors.centerIn: parent
                                                 name: isVision ? "visibility" : "visibility_off"
                                                 size: 12
@@ -1628,7 +1629,7 @@ PluginSettings {
                         width: parent.width
                         spacing: Theme.spacingS
 
-                        DankTextField {
+                        DTextField {
                             Layout.fillWidth: true
                             text: root.customModelInput
                             placeholderText: "手动添加指定模型 ID (如 deepseek-reasoner)..."
@@ -1786,7 +1787,7 @@ PluginSettings {
                                 width: parent.width
                                 spacing: Theme.spacingS
 
-                                DankIcon {
+                                DIcon {
                                     name: modelData.icon || "smart_toy"
                                     size: 20
                                     color: modelData.color || Theme.primary
@@ -1831,18 +1832,18 @@ PluginSettings {
                                 }
 
                                 // Action Buttons
-                                DankActionButton {
+                                DActionButton {
                                     iconName: "bolt"
                                     visible: (modelData.models || []).length > 0
                                     onClicked: root.benchmarkAllModels(modelData)
                                 }
 
-                                DankActionButton {
+                                DActionButton {
                                     iconName: "edit"
                                     onClicked: root.openEditProvider(modelData)
                                 }
 
-                                DankActionButton {
+                                DActionButton {
                                     iconName: "delete"
                                     visible: modelData.id !== "agnes"
                                     onClicked: providerStore.deleteProvider(modelData.id)
@@ -1875,7 +1876,7 @@ PluginSettings {
                                             spacing: 4
 
                                             // Vision icon indicator if model supports vision
-                                            DankIcon {
+                                            DIcon {
                                                 visible: !!modelData.vision
                                                 name: "visibility"
                                                 size: 13
@@ -1914,7 +1915,7 @@ PluginSettings {
                                                 border.width: 1
                                                 border.color: isSelected ? Theme.withAlpha("#ffffff", 0.4) : Theme.outlineVariant
 
-                                                DankIcon {
+                                                DIcon {
                                                     anchors.centerIn: parent
                                                     name: isBenchmarking ? "hourglass_top" : "bolt"
                                                     size: 11

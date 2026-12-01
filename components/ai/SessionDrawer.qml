@@ -4,6 +4,7 @@ import Quickshell
 import Quickshell.Io
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 StyledRect {
     id: root
@@ -109,7 +110,7 @@ StyledRect {
             Layout.fillWidth: true
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: "forum"
                 size: 20
                 color: Theme.primary
@@ -130,7 +131,7 @@ StyledRect {
                 radius: 6
                 color: closeHover.hovered ? Theme.surfaceContainerHigh : "transparent"
 
-                DankIcon {
+                DIcon {
                     anchors.centerIn: parent
                     name: "close"
                     size: 16
@@ -184,7 +185,7 @@ StyledRect {
                     anchors.margins: Theme.spacingS
                     spacing: Theme.spacingS
 
-                    DankIcon {
+                    DIcon {
                         name: "chat_bubble_outline"
                         size: 16
                         color: (modelData.id === root.currentSessionId) ? Theme.primary : Theme.surfaceVariantText
@@ -220,7 +221,7 @@ StyledRect {
                         radius: 4
                         color: delHover.hovered ? "#d32f2f" : "transparent"
 
-                        DankIcon {
+                        DIcon {
                             anchors.centerIn: parent
                             name: "delete"
                             size: 14
@@ -248,7 +249,7 @@ StyledRect {
                     anchors.centerIn: parent
                     spacing: Theme.spacingS
 
-                    DankIcon {
+                    DIcon {
                         Layout.alignment: Qt.AlignHCenter
                         name: "chat"
                         size: 32
@@ -276,7 +277,7 @@ StyledRect {
                 anchors.centerIn: parent
                 spacing: Theme.spacingS
 
-                DankIcon {
+                DIcon {
                     name: "delete_sweep"
                     size: 16
                     color: clearHover.hovered ? "#ffffff" : Theme.surfaceVariantText

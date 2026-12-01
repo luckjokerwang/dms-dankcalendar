@@ -4,6 +4,7 @@ import QtQuick.Controls
 import Quickshell
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 StyledRect {
     id: root
@@ -272,7 +273,7 @@ StyledRect {
                     anchors.centerIn: parent
                     spacing: 4
 
-                    DankIcon {
+                    DIcon {
                         name: (currentMode === "history") ? "history" :
                               (currentMode === "model") ? "bolt" :
                               (currentMode === "provider") ? "hub" : "terminal"
@@ -351,7 +352,7 @@ StyledRect {
                             radius: 6
                             color: (root.selectedIndex === index) ? Qt.rgba(255, 255, 255, 0.2) : Theme.surfaceContainerHighest
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: (root.currentMode === "root") ? (modelData.icon || "code") :
                                       (root.currentMode === "history") ? "chat_bubble_outline" :
@@ -416,7 +417,7 @@ StyledRect {
                                         id: vBadgeRow
                                         anchors.centerIn: parent
                                         spacing: 2
-                                        DankIcon {
+                                        DIcon {
                                             name: "visibility"
                                             size: 10
                                             color: (root.selectedIndex === index) ? "#ffffff" : Theme.primary
@@ -462,7 +463,7 @@ StyledRect {
                         }
 
                         // Active status checkmark
-                        DankIcon {
+                        DIcon {
                             visible: (root.currentMode === "model" && !!modelData.isActive) ||
                                      (root.currentMode === "provider" && root.providerConfig && root.providerConfig.activeProvider === modelData.id)
                             name: "check"

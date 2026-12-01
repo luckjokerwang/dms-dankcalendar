@@ -7,6 +7,7 @@ import qs.Common
 import qs.Modules.Plugins
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 import "./store"
 import "./components"
 import "./components/pills"
@@ -323,7 +324,7 @@ PluginComponent {
                         spacing: Theme.spacingXS
                         visible: calendarStoreItem.hasEvent && (!!calendarStoreItem.eventMeetingUrl || !!calendarStoreItem.eventUrl)
 
-                        DankIcon {
+                        DIcon {
                             name: calendarStoreItem.eventMeetingUrl ? "videocam" : "link"
                             size: 14
                             color: Theme.primary
@@ -343,7 +344,7 @@ PluginComponent {
                         spacing: Theme.spacingXS
                         visible: calendarStoreItem.hasEvent && !!calendarStoreItem.eventLocation
 
-                        DankIcon {
+                        DIcon {
                             name: "location_on"
                             size: 14
                             color: Theme.surfaceVariantText

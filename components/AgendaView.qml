@@ -4,6 +4,7 @@ import Quickshell
 import qs.Common
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 import "../store"
 
 Item {
@@ -302,7 +303,7 @@ Item {
         }
     }
 
-    DankFlickable {
+    DFlickable {
         id: agendaFlick
         anchors.fill: parent
         anchors.margins: Theme.spacingS
@@ -523,7 +524,7 @@ Item {
                                                         id: evTagRow
                                                         anchors.centerIn: parent
                                                         spacing: 2
-                                                        DankIcon {
+                                                        DIcon {
                                                             name: modelData.icon || "label"
                                                             size: 9
                                                             color: bColor
@@ -579,7 +580,7 @@ Item {
                                     id: joinRow
                                     anchors.centerIn: parent
                                     spacing: 3
-                                    DankIcon {
+                                    DIcon {
                                         name: "videocam"
                                         size: 14
                                         color: Theme.primary
@@ -627,7 +628,7 @@ Item {
                                         onTriggered: evCopyBtn.recentlyCopied = false
                                     }
 
-                                    DankIcon {
+                                    DIcon {
                                         name: evCopyBtn.recentlyCopied ? "check" : "content_copy"
                                         size: 14
                                         color: evCopyBtn.recentlyCopied ? "#10b981" : (evCopyMouse.containsMouse ? Theme.primary : Theme.surfaceVariantText)
@@ -663,7 +664,7 @@ Item {
                                     radius: 13
                                     color: openMouse.containsMouse ? Theme.surfaceContainerHighest : "transparent"
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "open_in_new"
                                         size: 14
                                         color: openMouse.containsMouse ? Theme.primary : Theme.surfaceVariantText
@@ -692,7 +693,7 @@ Item {
                                     radius: 13
                                     color: deleteMouse.containsMouse ? Theme.surfaceContainerHighest : "transparent"
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "delete"
                                         size: 14
                                         color: deleteMouse.containsMouse ? Theme.error : Theme.surfaceVariantText

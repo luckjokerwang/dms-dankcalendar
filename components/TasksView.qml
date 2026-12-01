@@ -4,6 +4,7 @@ import Quickshell
 import qs.Common
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 import "../store"
 
 Item {
@@ -456,7 +457,7 @@ Item {
         anchors.rightMargin: Theme.spacingS
         height: 42
 
-        DankTextField {
+        DTextField {
             id: taskTextInput
             anchors.fill: parent
             leftIconName: "add"
@@ -531,7 +532,7 @@ Item {
                 anchors.verticalCenter: parent.verticalCenter
                 color: addBtnMouse.containsMouse ? Theme.primaryHover : Theme.primary
 
-                DankIcon {
+                DIcon {
                     name: "arrow_forward"
                     size: 16
                     color: Theme.primaryText
@@ -549,7 +550,7 @@ Item {
         }
     }
 
-    DankFlickable {
+    DFlickable {
         id: tasksFlick
         anchors.top: topInputBox.bottom
         anchors.left: parent.left
@@ -586,7 +587,7 @@ Item {
                     anchors.centerIn: parent
                     spacing: Theme.spacingS
 
-                    DankIcon {
+                    DIcon {
                         id: classifyIcon
                         name: (activeStore && activeStore.isClassifyingBatch) ? "sync" : "auto_awesome"
                         size: 15
@@ -730,7 +731,7 @@ Item {
                         anchors.centerIn: parent
                         spacing: 3
 
-                        DankIcon {
+                        DIcon {
                             name: "event_upcoming"
                             size: 12
                             color: dueTagPill.isSelected ? "#ffffff" : "#e11d48"
@@ -778,7 +779,7 @@ Item {
                             anchors.centerIn: parent
                             spacing: 3
 
-                            DankIcon {
+                            DIcon {
                                 name: modelData.icon || "label"
                                 size: 12
                                 color: isSelected ? "#ffffff" : tagPill.tagColor
@@ -817,7 +818,7 @@ Item {
                     anchors.centerIn: parent
                     spacing: Theme.spacingXS
 
-                    DankIcon {
+                    DIcon {
                         name: "task_alt"
                         size: 28
                         color: Theme.primary
@@ -899,7 +900,7 @@ Item {
                                 color: checkMouse.containsMouse ? Theme.withAlpha(Theme.primary, 0.15) : "transparent"
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: checkMouse.containsMouse ? "check_circle" : "radio_button_unchecked"
                                     size: 18
                                     color: checkMouse.containsMouse ? Theme.primary : Theme.surfaceVariantText
@@ -983,7 +984,7 @@ Item {
                                         visible: !!pendingRow.modelData.due
                                         spacing: 2
 
-                                        DankIcon {
+                                        DIcon {
                                             name: tasksView.isTaskOverdue(pendingRow.modelData.due, pendingRow.modelData.allDay) ? "error" : "calendar_today"
                                             size: 11
                                             color: tasksView.getDueColor(pendingRow.modelData.due, pendingRow.modelData.allDay)
@@ -1015,7 +1016,7 @@ Item {
                                                 anchors.centerIn: parent
                                                 spacing: 2
 
-                                                DankIcon {
+                                                DIcon {
                                                     name: modelData.icon || "label"
                                                     size: 9
                                                     color: bColor
@@ -1062,7 +1063,7 @@ Item {
                                         onTriggered: copyBtn.recentlyCopied = false
                                     }
 
-                                    DankIcon {
+                                    DIcon {
                                         name: copyBtn.recentlyCopied ? "check" : "content_copy"
                                         size: 14
                                         color: copyBtn.recentlyCopied ? "#10b981" : (copyMouse.containsMouse ? Theme.primary : Theme.surfaceVariantText)
@@ -1090,7 +1091,7 @@ Item {
                                     radius: 13
                                     color: delMouse.containsMouse ? Theme.surfaceContainerHighest : "transparent"
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "delete"
                                         size: 15
                                         color: delMouse.containsMouse ? Theme.error : Theme.surfaceVariantText
@@ -1133,7 +1134,7 @@ Item {
                         anchors.rightMargin: Theme.spacingS
                         spacing: Theme.spacingS
 
-                        DankIcon {
+                        DIcon {
                             name: tasksView.showCompleted ? "expand_more" : "chevron_right"
                             size: 16
                             color: Theme.surfaceVariantText
@@ -1197,7 +1198,7 @@ Item {
                                 color: "transparent"
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: "check_circle"
                                     size: 16
                                     color: uncheckMouse.containsMouse ? Theme.surfaceVariantText : Theme.primary
@@ -1253,7 +1254,7 @@ Item {
                                         visible: !!completedRow.modelData.due
                                         spacing: 2
 
-                                        DankIcon {
+                                        DIcon {
                                             name: "calendar_today"
                                             size: 10
                                             color: Theme.surfaceVariantText
@@ -1284,7 +1285,7 @@ Item {
                                                 anchors.centerIn: parent
                                                 spacing: 2
 
-                                                DankIcon {
+                                                DIcon {
                                                     name: modelData.icon || "label"
                                                     size: 8
                                                     color: bColor
@@ -1323,7 +1324,7 @@ Item {
                                         onTriggered: copyCompBtn.recentlyCopied = false
                                     }
 
-                                    DankIcon {
+                                    DIcon {
                                         name: copyCompBtn.recentlyCopied ? "check" : "content_copy"
                                         size: 13
                                         color: copyCompBtn.recentlyCopied ? "#10b981" : (copyCompMouse.containsMouse ? Theme.primary : Theme.surfaceVariantText)
@@ -1351,7 +1352,7 @@ Item {
                                     radius: 12
                                     color: delCompMouse.containsMouse ? Theme.surfaceContainerHighest : "transparent"
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "delete"
                                         size: 14
                                         color: delCompMouse.containsMouse ? Theme.error : Theme.surfaceVariantText
