@@ -5,6 +5,7 @@ import Quickshell
 import Quickshell.Io
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 import "../../store"
 
 Rectangle {
@@ -80,7 +81,7 @@ Rectangle {
                 color: Theme.primary
             }
             Item { Layout.fillWidth: true }
-            DankActionButton {
+            DActionButton {
                 iconName: "close"
                 onClicked: modal.closed()
             }

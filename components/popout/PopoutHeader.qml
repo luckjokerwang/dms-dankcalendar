@@ -1,6 +1,7 @@
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 import "../../store"
 
 Item {
@@ -65,7 +66,7 @@ Item {
         anchors.rightMargin: Theme.spacingXS
         anchors.verticalCenter: parent.verticalCenter
 
-        DankActionButton {
+        DActionButton {
             iconName: "add"
             onClicked: header.newEventRequested()
         }
@@ -77,7 +78,7 @@ Item {
             radius: Theme.cornerRadiusSmall
             color: syncMouse.containsMouse ? Theme.surfaceContainerHigh : "transparent"
 
-            DankIcon {
+            DIcon {
                 id: syncIcon
                 name: "sync"
                 size: 18
@@ -108,12 +109,12 @@ Item {
             }
         }
 
-        DankActionButton {
+        DActionButton {
             iconName: "settings"
             onClicked: header.settingsRequested()
         }
 
-        DankActionButton {
+        DActionButton {
             iconName: "close"
             onClicked: header.closeRequested()
         }

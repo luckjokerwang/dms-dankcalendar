@@ -7,6 +7,7 @@ import qs.Common
 import qs.Widgets
 import qs.Modals.FileBrowser
 import qs.Services
+import qs.DCommon.Widgets
 
 StyledRect {
     id: root
@@ -955,7 +956,7 @@ StyledRect {
                     radius: 8
                     color: drawerHover.hovered ? Theme.surfaceContainerHighest : "transparent"
 
-                    DankIcon {
+                    DIcon {
                         anchors.centerIn: parent
                         name: "history"
                         size: 16
@@ -997,7 +998,7 @@ StyledRect {
                         anchors.centerIn: parent
                         spacing: 4
 
-                        DankIcon {
+                        DIcon {
                             name: "bolt"
                             size: 13
                             color: modelChipHover.hovered ? Theme.onPrimaryContainer : Theme.primary
@@ -1010,7 +1011,7 @@ StyledRect {
                             color: modelChipHover.hovered ? Theme.onPrimaryContainer : Theme.primary
                         }
 
-                        DankIcon {
+                        DIcon {
                             name: root.showModelMenu ? "expand_less" : "expand_more"
                             size: 13
                             color: modelChipHover.hovered ? Theme.onPrimaryContainer : Theme.surfaceVariantText
@@ -1040,7 +1041,7 @@ StyledRect {
                     radius: 8
                     color: provQuickHover.hovered ? Theme.surfaceContainerHighest : "transparent"
 
-                    DankIcon {
+                    DIcon {
                         anchors.centerIn: parent
                         name: "tune"
                         size: 15
@@ -1064,7 +1065,7 @@ StyledRect {
                     radius: 8
                     color: newHover.hovered ? Theme.surfaceContainerHighest : "transparent"
 
-                    DankIcon {
+                    DIcon {
                         anchors.centerIn: parent
                         name: "add_comment"
                         size: 16
@@ -1144,7 +1145,7 @@ StyledRect {
                                         anchors.centerIn: parent
                                         spacing: 4
 
-                                        DankIcon {
+                                        DIcon {
                                             name: "description"
                                             size: 13
                                             color: Theme.primary
@@ -1183,7 +1184,7 @@ StyledRect {
                             Layout.fillWidth: true
                             spacing: Theme.spacingXS
 
-                            DankIcon {
+                            DIcon {
                                 name: modelData.error ? "error" : "smart_toy"
                                 size: 16
                                 color: modelData.error ? "#d32f2f" : Theme.primary
@@ -1218,7 +1219,7 @@ StyledRect {
                                     anchors.centerIn: parent
                                     spacing: 3
 
-                                    DankIcon {
+                                    DIcon {
                                         name: copyBtn.copied ? "check" : "content_copy"
                                         size: 12
                                         color: copyBtn.copied ? "#2e7d32" : (copyHover.hovered ? Theme.primary : Theme.surfaceVariantText)
@@ -1351,7 +1352,7 @@ StyledRect {
                     RowLayout {
                         spacing: Theme.spacingXS
 
-                        DankIcon {
+                        DIcon {
                             name: "smart_toy"
                             size: 15
                             color: Theme.primary
@@ -1410,7 +1411,7 @@ StyledRect {
                     spacing: Theme.spacingM
                     width: parent.width - Theme.spacingL * 2
 
-                    DankIcon {
+                    DIcon {
                         Layout.alignment: Qt.AlignHCenter
                         name: "auto_awesome"
                         size: 38
@@ -1612,7 +1613,7 @@ StyledRect {
                                 radius: 9
                                 color: "#cc000000"
 
-                                DankIcon {
+                                DIcon {
                                     anchors.centerIn: parent
                                     name: "close"
                                     size: 12
@@ -1640,7 +1641,7 @@ StyledRect {
                                 anchors.centerIn: parent
                                 spacing: Theme.spacingXS
 
-                                DankIcon {
+                                DIcon {
                                     name: "description"
                                     size: 16
                                     color: Theme.primary
@@ -1653,7 +1654,7 @@ StyledRect {
                                     color: Theme.surfaceText
                                 }
 
-                                DankIcon {
+                                DIcon {
                                     name: "close"
                                     size: 14
                                     color: Theme.surfaceVariantText
@@ -1699,7 +1700,7 @@ StyledRect {
                             leftPadding: 8
                             rightPadding: 8
 
-                            cursorDelegate: DankTextCursor {
+                            cursorDelegate: DTextCursor {
                                 id: chatCursor
                                 color: Theme.primary
                                 x: chatInputField.cursorRectangle.x
@@ -1870,7 +1871,7 @@ StyledRect {
                             radius: 8
                             color: pasteClipHover.hovered ? Theme.surfaceContainerHighest : "transparent"
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: "content_paste"
                                 size: 17
@@ -1892,7 +1893,7 @@ StyledRect {
                             radius: 8
                             color: clipHover.hovered ? Theme.surfaceContainerHighest : "transparent"
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: "attach_file"
                                 size: 17
@@ -1919,7 +1920,7 @@ StyledRect {
                                 anchors.centerIn: parent
                                 spacing: 2
 
-                                DankIcon {
+                                DIcon {
                                     name: "terminal"
                                     size: 13
                                     color: Theme.surfaceVariantText
@@ -1953,7 +1954,7 @@ StyledRect {
                             radius: 16
                             color: root.isGenerating ? "#d32f2f" : Theme.primary
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: root.isGenerating ? "stop" : "arrow_upward"
                                 size: 18

@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 import "../../store"
 
 Item {
@@ -40,7 +41,7 @@ Item {
             height: iconSize
             anchors.verticalCenter: parent.verticalCenter
 
-            DankIcon {
+            DIcon {
                 id: hIcon
                 name: (calendarStore && calendarStore.isLoading) ? "sync" : (barModule === "tasks" ? "task_alt" : "calendar_today")
                 size: iconSize

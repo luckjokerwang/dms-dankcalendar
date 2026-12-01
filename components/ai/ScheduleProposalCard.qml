@@ -4,6 +4,7 @@ import Quickshell
 import Quickshell.Io
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 StyledRect {
     id: root
@@ -115,7 +116,7 @@ StyledRect {
             Layout.fillWidth: true
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: isCommitted ? "check_circle" : "auto_awesome"
                 size: 18
                 color: isCommitted ? "#2e7d32" : Theme.primary
@@ -172,7 +173,7 @@ StyledRect {
                             border.width: (root.selectedEvents[index] !== false) ? 0 : 2
                             border.color: Theme.surfaceVariantText
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: "check"
                                 size: 14
@@ -259,7 +260,7 @@ StyledRect {
                             border.width: (root.selectedTasks[index] !== false) ? 0 : 2
                             border.color: Theme.surfaceVariantText
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: "check"
                                 size: 14
@@ -340,7 +341,7 @@ StyledRect {
                 anchors.centerIn: parent
                 spacing: Theme.spacingS
 
-                DankIcon {
+                DIcon {
                     name: isCommitted ? "check_circle" : (isWriting ? "sync" : "done_all")
                     size: 16
                     color: "#ffffff"

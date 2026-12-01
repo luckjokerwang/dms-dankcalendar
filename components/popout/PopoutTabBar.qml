@@ -1,6 +1,7 @@
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 import "../../store"
 
 Item {
@@ -83,7 +84,7 @@ Item {
                 anchors.centerIn: parent
                 spacing: Theme.spacingXS
 
-                DankIcon {
+                DIcon {
                     name: "calendar_today"
                     size: 15
                     color: parent.parent.isCurrent ? Theme.primaryText : Theme.surfaceText
@@ -119,7 +120,7 @@ Item {
                 anchors.centerIn: parent
                 spacing: Theme.spacingXS
 
-                DankIcon {
+                DIcon {
                     name: "task_alt"
                     size: 15
                     color: parent.parent.isCurrent ? Theme.primaryText : Theme.surfaceText
@@ -157,7 +158,7 @@ Item {
                 anchors.centerIn: parent
                 spacing: Theme.spacingXS
 
-                DankIcon {
+                DIcon {
                     name: "smart_toy"
                     size: 15
                     color: parent.parent.isCurrent ? Theme.primaryText : Theme.surfaceText
